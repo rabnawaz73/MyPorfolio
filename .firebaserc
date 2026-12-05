@@ -1,5 +1,14 @@
 {
   "projects": {
     "default": "rabnawazportfolio"
+  },
+  "targets": {
+    "rabnawazportfolio": {
+      "hosting": {
+        "rabnawazportfolio": [
+          "rabnawazportfolio"
+        ]
+      }
+    }
   }
 }
